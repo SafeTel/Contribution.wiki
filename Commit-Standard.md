@@ -8,6 +8,8 @@ Sur cette page, vous pouvez retrouver les références pour les topics des secti
 - [FIX](https://github.com/SafeTel/Contribution/wiki/Commit-Standard#fix-commit)
 - [HOTFIX](https://github.com/SafeTel/Contribution/wiki/Commit-Standard#hotfix-commit)
 
+---
+
 # Commentaire de commit
 
 Un commentaire de commit doit être explicite.
@@ -21,6 +23,8 @@ Valid:
 ```
 [FIX] crash on login with invalid characters (case 458)
 ```
+
+---
 
 # ADD commit
 
@@ -36,6 +40,8 @@ Exemple:
 [ADD] cors dependencies
 ```
 
+---
+
 # UP commit
 
 Ce commit est utilisé pour update quelque chose qui était préalablement déjà présent.
@@ -50,6 +56,8 @@ Exemple:
 [UP] action name NewRedditPost according to the documentation
 ```
 
+---
+
 # FIX commit
 
 Ce commit est utilisé pour fix quelque chose dans le projet.
@@ -63,6 +71,8 @@ Exemple:
 ```
 [FIX] build error, typo on docker's ports
 ```
+
+---
 
 # HOTFIX commit
 
