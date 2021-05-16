@@ -31,8 +31,8 @@ Ces règles sont là pour maintenir la qualitée du code ainsi que la compréhen
 **ATTENTION**: Une branche de Feature ne peut pas à être directement faire l'objet d'une PR ou d'un merge directement vers PROD, dans le cas contraire les commits seront supprimés.
 
 Dans cette section, vous pouvez retrouver les références pour les topics des sections suivantes:
-- [Point de vue, créateur de la PR]()
-- [Point de vue, reviewer de la PR]()
+- [Point de vue, créateur de la PR](https://github.com/SafeTel/Contribution/wiki/Pull-Requests-%26amp%3B-Merge#point-de-vue-cr%C3%A9ateur-de-la-pr)
+- [Point de vue, reviewer de la PR](https://github.com/SafeTel/Contribution/wiki/Pull-Requests-%26amp%3B-Merge#point-de-vue-reviewer-de-la-pr)
 
 ## Point de vue, créateur de la PR
 
