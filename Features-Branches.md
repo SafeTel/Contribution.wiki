@@ -4,6 +4,8 @@ Sur cette page, vous pouvez retrouver les références pour les topics des secti
 - [Features Branches](https://github.com/SafeTel/Contribution/wiki/Features-Branches#features-branches)
 - [Convention de nommage](https://github.com/SafeTel/Contribution/wiki/Features-Branches#convention-de-nommage)
 
+---
+
 # Features Branches
 
 **ATTENTION:** Cette page utilise les connaissances de [General Branches]().
@@ -19,6 +21,8 @@ Voici un example d'architecture de repo:
 </p>
 
 Chaque feature doit être au stable et couverte par des tests.
+
+---
 
 # Convention de nommage
 
