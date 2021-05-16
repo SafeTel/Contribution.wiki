@@ -11,6 +11,8 @@ Dans cette section, vous pouvez retrouver les références pour les topics des s
 
 Ces protocoles sont strict et rigide afin de préserver l'intégritée du code et des fonctionnalitées mises au service des utilisateurs et/ou testeurs.
 
+---
+
 # Bases du protocol de Merge
 
 Pour pouvoir merge du code vers une branche, il est obligatoire d'utiliser le système de PR (Pull Request) afin de pouvoir échanger à propos du code à merge.
