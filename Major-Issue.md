@@ -26,6 +26,18 @@ Si le problème se montre présent également chez les autres membres de votre p
 
 # Protocole en cas de problème majeur
 
+## Protocole
+
+Sur cette section, vous pouvez retrouver les références pour les topics des sections suivantes:
+- [Protocole d'intégritée du projet]()
+- [Ouvrir une Issue sur la branche concernée]()
+- [Organiser une réunion]()
+- [Résolution de l'issue]()
+
+---
+
+## Protocole d'intégritée du projet
+
 Dans le cas d'un problème majeur dans votre pôle voici le protocole à suivre.
 
 Si le problème concerne la branche **PROD** ou **DEV**, le pôle doit se concerter et se concentrer sur le fait de résoudre le problème. Le pôle doit alors passer en confinement sur le problème.
