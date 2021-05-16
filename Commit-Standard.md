@@ -2,11 +2,11 @@
 
 Sur cette page, vous pouvez retrouver les références pour les topics des sections suivantes:
 
-- [Commentaire de commit]()
-- [ADD]()
-- [UP]()
-- [FIX]()
-- [HOTFIX]()
+- [Commentaire de commit](https://github.com/SafeTel/Contribution/wiki/Commit-Standard#commentaire-de-commit)
+- [ADD](https://github.com/SafeTel/Contribution/wiki/Commit-Standard#add-commit)
+- [UP](https://github.com/SafeTel/Contribution/wiki/Commit-Standard#up-commit)
+- [FIX](https://github.com/SafeTel/Contribution/wiki/Commit-Standard#fix-commit)
+- [HOTFIX](https://github.com/SafeTel/Contribution/wiki/Commit-Standard#hotfix-commit)
 
 # Commentaire de commit
 
@@ -68,7 +68,7 @@ Exemple:
 
 Ce commit est utilisé pour fix quelque chose qui compromets l'intégritée du projet.
 
-**ATTENTION:** Ce type de commit est uniquement autorisé sur les branches désignées comme étant PROD ([plus d'informations]()).
+**ATTENTION:** Ce type de commit est uniquement autorisé sur les branches désignées comme étant PROD ([plus d'informations](https://github.com/SafeTel/Contribution/wiki/General-Branches#branche-prod)).
 
 Structure:
 ```
