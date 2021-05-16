@@ -6,6 +6,8 @@ Sur cette page, vous pouvez retrouver les références pour les topics des secti
 - [Branche PROD](https://github.com/SafeTel/Contribution/wiki/General-Branches#branche-prod)
 - [Résumé des Branches Générales](https://github.com/SafeTel/Contribution/wiki/General-Branches#r%C3%A9sum%C3%A9-des-branches-g%C3%A9n%C3%A9rales)
 
+---
+
 # Branche DEV & Refactorisation
 
 Dans cette section, vous pouvez retrouver les références pour les topics des sections suivantes:
@@ -33,6 +35,8 @@ Dans le cas d'une refactorisation du code à partir de **DEV** voici l'architect
     <img src="https://github.com/SafeTel/Contribution/blob/master/images/refactorisation.PNG" width="550">
 </p>
 
+---
+
 # Branche PROD
 
 **ATTENTION:** La branche **PROD** est désigné comme étant la branche "MASTER".
@@ -40,6 +44,8 @@ Dans le cas d'une refactorisation du code à partir de **DEV** voici l'architect
 La branche Prod est la branche qui désigne le code déployé au clients, cette branche doit être stable et fonctionelle, aucun commit ne doit toucher le code hors des commit HOTFIX ([plus d'information](https://github.com/SafeTel/Contribution/wiki/Commit-Standard#hotfix-commit)).
 
 Cette branche doit être couverte par des tests.
+
+---
 
 # Résumé des Branches Générales
 
