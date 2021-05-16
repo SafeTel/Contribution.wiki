@@ -1,13 +1,13 @@
 # Resume Pull Rrequest & Merge
 
 **ATTENTION**: Cette page utilise les connaissances des pages:
-- [General Branches]()
-- [Features Branches]()
+- [General Branches](https://github.com/SafeTel/Contribution/wiki/General-Branches)
+- [Features Branches](https://github.com/SafeTel/Contribution/wiki/Features-Branches)
 
 Dans cette section, vous pouvez retrouver les références pour les topics des sections suivantes:
-- [Bases du protocloe de Merge]()
-- [Merge une Feature à DEV]()
-- [Merge DEV vers PROD]()
+- [Bases du protocloe de Merge](https://github.com/SafeTel/Contribution/wiki/Pull-Requests-%26amp%3B-Merge#bases-du-protocol-de-merge)
+- [Merge une Feature à DEV](https://github.com/SafeTel/Contribution/wiki/Pull-Requests-%26amp%3B-Merge#merge-une-feature-%C3%A0-dev)
+- [Merge DEV vers PROD](https://github.com/SafeTel/Contribution/wiki/Pull-Requests-%26amp%3B-Merge#merge-dev-vers-prod)
 
 Ces protocoles sont strict et rigide afin de préserver l'intégritée du code et des fonctionnalitées mises au service des utilisateurs et/ou testeurs.
 
@@ -21,6 +21,8 @@ Plusieures règles viennent s'appliquer à celà:
 - La personne ayant créer la PR ne peut lancer le merge vers la branche de destination.
 
 Ces règles sont là pour maintenir la qualitée du code ainsi que la compréhension des diffiultées rencontrées durant le développement.
+
+---
 
 # Merge une Feature à DEV
 
@@ -59,6 +61,8 @@ La vérification d'une PR doit passer par plusieures étapes:
 Dans le cas où toute les vérifications sont validées la PR, elle peut être approuvée.
 
 Dans le cas où il y a un ou des obstacles à la validation la PR doit faire l'objet d'une review expliquant précisement le refus afin que le developpeur puisse ajuster son code.
+
+---
 
 # Merge DEV vers PROD
 
