@@ -30,7 +30,7 @@ La refactorisation d'un projet doit être effectué à partir de la branche **DE
 Dans le cas d'une refactorisation du code à partir de **DEV** voici l'architecture à adopter.
 
 <p align="center">
-    <img src="">
+    <img src="" width="550">
 </p>
 
 # Branche PROD
@@ -50,5 +50,5 @@ La branche **DEV**, est la branche qui recoit les merge de branche de features, 
 La branche **PROD**, est la branche recevant les avancées de la branche **DEV**, elle représente le code déployé aux clients, cettre branche doit être stable, et couverte par des tests d'intégrations.
 
 <p align="center">
-    <img src="https://github.com/AmayaHena/Nyx/blob/master/images/nyx_logo.png" width="550">
+    <img src="" width="550">
 </p>
