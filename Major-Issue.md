@@ -26,11 +26,9 @@ Si le problème se montre présent également chez les autres membres de votre p
 
 # Protocole en cas de problème majeur
 
-## Protocole
-
 Sur cette section, vous pouvez retrouver les références pour les topics des sections suivantes:
-- [Protocole d'intégritée du projet]()
-- [Ouvrir une Issue sur la branche concernée]()
+- [Protocole d'intégritée du projet](https://github.com/SafeTel/Contribution/wiki/Major-Issue#protocole-dint%C3%A9grit%C3%A9e-du-projet)
+- [Ouvrir une Issue sur la branche concernée](https://github.com/SafeTel/Contribution/wiki/Major-Issue#ouvrir-une-issue-sur-la-branche-concern%C3%A9e)
 - [Organiser une réunion]()
 - [Résolution de l'issue]()
 
@@ -54,7 +52,7 @@ Ouvrir une issue en précisant tous les détails du cas de l'issue, notament le 
 
 Pensez également à éttofer votre Issue avec des capture d'image et des logs d'erreurs.
 
-## Organisez une réunion
+## Organiser une réunion
 
 Organisez une réunion avec votre pôle afin de discuter et de s'assurer de la compréhension de tous les membre du pôle du problème.
 
