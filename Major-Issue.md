@@ -29,8 +29,8 @@ Si le problème se montre présent également chez les autres membres de votre p
 Sur cette section, vous pouvez retrouver les références pour les topics des sections suivantes:
 - [Protocole d'intégritée du projet](https://github.com/SafeTel/Contribution/wiki/Major-Issue#protocole-dint%C3%A9grit%C3%A9e-du-projet)
 - [Ouvrir une Issue sur la branche concernée](https://github.com/SafeTel/Contribution/wiki/Major-Issue#ouvrir-une-issue-sur-la-branche-concern%C3%A9e)
-- [Organiser une réunion]()
-- [Résolution de l'issue]()
+- [Organiser une réunion](https://github.com/SafeTel/Contribution/wiki/Major-Issue#organiser-une-r%C3%A9union)
+- [Résolution de l'issue](https://github.com/SafeTel/Contribution/wiki/Major-Issue#r%C3%A9solution-de-lissue)
 
 ## Protocole d'intégritée du projet
 
