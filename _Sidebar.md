@@ -6,6 +6,8 @@
 
 # Contribution
 
+[[Resume Contribution]]
+
 [[Commit Standard]]
 
 [[General Branches]]
