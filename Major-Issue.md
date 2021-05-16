@@ -3,10 +3,12 @@
 Un problème majeur est défini comme étant un bug ou un problème générique menaçant l'intégritée du projet ou des Features présentes sur les branches **PROD** ou **DEV**.
 
 Dans cette section, vous pouvez retrouver les références pour les topics des sections suivantes:
-- [Découverte d'un problème majeur]()
-- [Protocole en cas de problème majeur]()
+- [Découverte d'un problème majeur](https://github.com/SafeTel/Contribution/wiki/Major-Issue#d%C3%A9couverte-dun-probl%C3%A8me-majeur)
+- [Protocole en cas de problème majeur](https://github.com/SafeTel/Contribution/wiki/Major-Issue#protocole-en-cas-de-probl%C3%A8me-majeur)
 
 A noter que pour tout problème majeur ou non, l'ouverture d'une **Issue** reste le meilleur moyen de résoudre le problème ainsi que d'en garder une trace écrite.
+
+---
 
 # Découverte d'un problème majeur
 
@@ -19,6 +21,8 @@ Dans le cas où vous pensez avoir découver un problème majeur, commencez par l
 Une fois ces vérifications faites et indiquent un problème majeur, contactez **immédiatement** votre pôle leur indiquant les circonstances précises du problème, et demandez leur de le reproduire de leur côté.
 
 Si le problème se montre présent également chez les autres membres de votre pôle vous pouvez passer à la section suivante.
+
+---
 
 # Protocole en cas de problème majeur
 
