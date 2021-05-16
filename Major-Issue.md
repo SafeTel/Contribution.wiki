@@ -34,8 +34,6 @@ Sur cette section, vous pouvez retrouver les références pour les topics des se
 - [Organiser une réunion]()
 - [Résolution de l'issue]()
 
----
-
 ## Protocole d'intégritée du projet
 
 Dans le cas d'un problème majeur dans votre pôle voici le protocole à suivre.
