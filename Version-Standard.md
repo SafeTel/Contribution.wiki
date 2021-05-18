@@ -3,17 +3,17 @@
 **ATTENTION:** C'est à votre pôle de décider de l'avancement des version à l'unanime. Toutes les versions mineures ne sont pas destinées à être déployée au contraire des versions majeurs qui ont pour objectif d'être toujours déployée sur PROD.
 
 Sur cette page, vous pouvez retrouver les références pour les topics des sections suivantes:
-- [Major Version]()
-- [Minor Version]()
-- [Fix Version]()
+- [Major Version](https://github.com/SafeTel/Contribution/wiki/Version-Standard#major-version)
+- [Minor Version](https://github.com/SafeTel/Contribution/wiki/Version-Standard#minor-version)
+- [Fix Version](https://github.com/SafeTel/Contribution/wiki/Version-Standard#fix-version)
 
 ---
 
 # Major Version
 
 Dans cette section, vous pouvez retrouver les références pour les topics des sections suivantes:
-- [Definition]()
-- [Convention de nommage]()
+- [Definition](https://github.com/SafeTel/Contribution/wiki/Version-Standard#definition)
+- [Convention de nommage](https://github.com/SafeTel/Contribution/wiki/Version-Standard#convention-de-nommage)
 
 ## Definition
 
@@ -47,8 +47,8 @@ V.1.0
 # Minor Version
 
 Dans cette section, vous pouvez retrouver les références pour les topics des sections suivantes:
-- [Definition]()
-- [Convention de nommage]()
+- [Definition](https://github.com/SafeTel/Contribution/wiki/Version-Standard#definition-1)
+- [Convention de nommage](https://github.com/SafeTel/Contribution/wiki/Version-Standard#convention-de-nommage-1)
 
 ## Definition
 
@@ -72,8 +72,8 @@ Version: V.1.2
 # Fix Version
 
 Dans cette section, vous pouvez retrouver les références pour les topics des sections suivantes:
-- [Definition]()
-- [Convention de nommage]()
+- [Definition](https://github.com/SafeTel/Contribution/wiki/Version-Standard#defenition)
+- [Convention de nommage](https://github.com/SafeTel/Contribution/wiki/Version-Standard#defenition)
 
 ## Defenition
 
