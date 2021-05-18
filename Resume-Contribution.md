@@ -4,4 +4,5 @@ Sur cette page vous retrouvez les références pour acceder aux sections suivant
 - [Features Branches](https://github.com/SafeTel/Contribution/wiki/Features-Branches)
 - [Pull Request & Merge](https://github.com/SafeTel/Contribution/wiki/Pull-Requests-%26amp%3B-Merge)
 - [Major Issue](https://github.com/SafeTel/Contribution/wiki/Major-Issue)
+- [Version Standard](https://github.com/SafeTel/Contribution/wiki/Version-Standard)
 
