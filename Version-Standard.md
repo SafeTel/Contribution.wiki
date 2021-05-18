@@ -40,6 +40,8 @@ Exemple:
 V.1.0
 ```
 
+---
+
 # Minor Version
 
 Dans cette section, vous pouvez retrouver les références pour les topics des sections suivantes:
