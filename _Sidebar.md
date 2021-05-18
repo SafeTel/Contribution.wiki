@@ -17,3 +17,5 @@
 [[Pull Requests & Merge]]
 
 [[Major Issue]]
+
+[[Version Standard]]
