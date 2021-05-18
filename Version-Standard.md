@@ -1,5 +1,7 @@
 # Resume Version Standrad
 
+**ATTENTION:** C'est à votre pôle de décider de l'avancement des version à l'unanime. Toutes les versions mineures ne sont pas destinées à être déployée au contraire des versions majeurs qui ont pour objectif d'être toujours déployée sur PROD.
+
 Sur cette page, vous pouvez retrouver les références pour les topics des sections suivantes:
 - [Major Version]()
 - [Minor Version]()
@@ -56,7 +58,7 @@ Lors du rendu d'une version mineur, une la documentation détaillée et exhausti
 
 ## Convention de nommage
 
-Une version mineur est représentée par le second digit après la version Majeur.
+Une version mineur est représentée par le second digit.
 
 Exemple:
 ```
@@ -65,8 +67,27 @@ Beta: B.0.4
 Version: V.1.2
 ```
 
+---
 
+# Fix Version
 
+Dans cette section, vous pouvez retrouver les références pour les topics des sections suivantes:
+- [Definition]()
+- [Convention de nommage]()
 
+## Defenition
 
+Une version de fix représente un débug ou une restructuration afin de débloquer un problème.
 
+Ce type de version permets de suivre précisement les erreurs et les difficultées rencontrées.
+
+## Convention de nommage
+
+Une version de fix est représentée par le troisième digit.
+
+Exemple:
+```
+Alpha: A.0.1.8
+Beta: B.0.4.1
+Version: V.1.2.3
+```
