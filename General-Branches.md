@@ -9,7 +9,7 @@ Sur cette page, vous pouvez retrouver les références pour les topics des secti
 
 ---
 
-## Branche DEV & Refactorisation
+# Branche DEV & Refactorisation
 
 Dans cette section, vous pouvez retrouver les références pour les topics des sections suivantes:
 
@@ -37,7 +37,13 @@ Dans le cas d'une refactorisation du code à partir de **DEV** voici l'architect
 </p>
 
 ---
+# Branche STAGING
 
+La branche Staging est une branche intermédiaire dont les versions mineurs et majeurs devront passer, cette branche se trouve entre DEV et PROD.
+
+Cette branche a pour but de corriger les potentiels bugs et conflits avant de passer en **PROD**.
+
+---
 # Branche PROD
 
 **ATTENTION:** La branche **PROD** est désigné comme étant la branche "MASTER".
