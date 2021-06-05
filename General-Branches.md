@@ -9,7 +9,7 @@ Sur cette page, vous pouvez retrouver les références pour les topics des secti
 
 ---
 
-# Branche DEV & Refactorisation
+## Branche DEV & Refactorisation
 
 Dans cette section, vous pouvez retrouver les références pour les topics des sections suivantes:
 
