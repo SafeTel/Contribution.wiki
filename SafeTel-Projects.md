@@ -16,18 +16,18 @@ Membres du pôle **Devops**:
 
 Membres du pôle **Backend**:
 - Arthur Brouiliard
-- Louis Clain
 - Marc Jammeron
+- Guillaume Le Berre
 
 # Frontend
 
 Membres du pôle **Frontend**:
 - Paul Cochet
 - Eliot Khalife
+- Louis Clain
 
 # Embarqué
 
 Membres du pôle **Embarqué**:
 - Maxence Abela
 - Thomas Péan
-- Guillaume Le Berre
