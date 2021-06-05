@@ -42,8 +42,10 @@ Dans le cas d'une refactorisation du code à partir de **DEV** voici l'architect
 La branche Staging est une branche intermédiaire dont les versions mineurs et majeurs devront passer, cette branche se trouve entre DEV et PROD.
 
 
-Des branches de fix peuvent y être tirées.
-
+Des branches de fix peuvent y être tirées, dont le format est:
+```
+Fix/<subject_to_fix>
+```
 
 Cette branche a pour but de corriger les potentiels bugs et conflits avant de passer en **PROD**.
 
