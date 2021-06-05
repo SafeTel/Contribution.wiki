@@ -3,6 +3,7 @@
 Sur cette page, vous pouvez retrouver les références pour les topics des sections suivantes:
 
 - [Branche DEV & Refactorisation](https://github.com/SafeTel/Contribution/wiki/General-Branches#branche-dev--refactorisation)
+- [Branche STAGING]()
 - [Branche PROD](https://github.com/SafeTel/Contribution/wiki/General-Branches#branche-prod)
 - [Résumé des Branches Générales](https://github.com/SafeTel/Contribution/wiki/General-Branches#r%C3%A9sum%C3%A9-des-branches-g%C3%A9n%C3%A9rales)
 
