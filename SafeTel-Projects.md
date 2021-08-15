@@ -10,14 +10,12 @@ Sur cette page vous pouvez retrouver les liens vers les projets relié à SafeTe
 # Devops
 
 Membres du pôle **Devops**:
-- Marc Jammeron
 - Louis Clain
 
 # Backend
 
 Membres du pôle **Backend**:
 - Arthur Brouiliard
-- Marc Jammeron
 - Guillaume Le Berre
 
 # Frontend
