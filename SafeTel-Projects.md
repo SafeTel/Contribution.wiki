@@ -15,7 +15,7 @@ Membres du pôle **Devops**:
 # Backend
 
 Membres du pôle **Backend**:
-- Arthur Brouiliard
+- Arthur Boulliard
 - Guillaume Le Berre
 
 # Frontend
