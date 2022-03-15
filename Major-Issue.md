@@ -50,7 +50,7 @@ Si le problème majeur a été détecté sur la branche **PROD**:
 
 Ouvrir une issue en précisant tous les détails du cas de l'issue, notament le scénario pas à pas afin de pouvoir reproduire le problème facilement.
 
-Pensez également à éttofer votre Issue avec des capture d'image et des logs d'erreurs.
+Pensez également à étoffer votre Issue avec des capture d'image et des logs d'erreurs.
 
 ## Organiser une réunion
 
